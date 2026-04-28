@@ -24,3 +24,17 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+/* Remove any ReactFlow background patterns */
+.react-flow__background {
+  display: none !important;
+}
+
+.react-flow__pane {
+  background: transparent !important;
+}
+
+/* Ensure no dots or patterns appear */
+.react-flow__renderer {
+  background: transparent !important;
+}
